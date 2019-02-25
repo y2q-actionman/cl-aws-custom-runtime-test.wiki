@@ -12,3 +12,6 @@ Index:
 * References
 * History
 * License
+
+* Images
+- [[/images/lambda_layer.png|lambda layer]]
