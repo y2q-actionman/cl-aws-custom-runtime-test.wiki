@@ -14,4 +14,4 @@ Index:
 * License
 
 * Image List
-[images](/images.md)
+[images](../images.md)
