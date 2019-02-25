@@ -13,5 +13,5 @@ Index:
 * History
 * License
 
-* Images
-- [[/images/lambda_layer.png|lambda layer]]
+* Image List
+[images](/images.md)
